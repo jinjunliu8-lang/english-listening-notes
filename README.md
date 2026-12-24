@@ -1,98 +1,52 @@
-# 英语听说复习笔记
+# 26 级专硕英语听说课 · 逐句精听与跟读
 
-**28 个主题 · 84 组英中例句 · 28 道复述练习**
+**28 套材料 · 706 条英中逐句对照 · 699 段逐句原声 · 103 题学习通参考答案**
 
-听懂了大意，换自己讲却卡住了？这套笔记把新闻、日常对话、演讲和影视片段中的听力难点，整理成每课三句的口语练习。适合大学生、研究生及英语自学者做听后复述、同伴互练和课堂热身。
+[逐句对照与录音](study/transcript.md)　｜　[学习通参考答案](study/answers.md)　｜　[下载离线包 ZIP](https://github.com/jinjunliu8-lang/english-listening-notes/releases/download/v1.0.0/english-listening-706.zip)
 
-[从第一课开始](lessons/01.md) · [试试日常短对话](lessons/17.md) · [下载 84 张 Anki 卡片](https://raw.githubusercontent.com/jinjunliu8-lang/english-listening-notes/main/cards.tsv)
+这套资料供课后精听、跟读和自测。选一套材料，先听原声，记下数字、否定词和转折词。再对照英文，试着只看中文复述。做完练习后，点本套标题下的链接核对答案。
 
-## 先试一题
+- **听原声**　逐句表里的时间链接对应单句 MP3。离线包解压后，双击 `study/listen.html` 就能逐句播放、调速和隐藏译文。也可直接打开 Markdown，保留旁边的 `audio` 文件夹。
+- **第 15 套《善意的行动》**　7 条英中对照和时间标记齐全，原声文件缺失。其余 27 套均有逐句录音。
+- **核对答案**　收录 65 道填空题（555 空）、25 道单选题、6 道判断题和 7 道简答题，另附 [74 秒疑点复听](study/review.mp3)。不含个人录音和手写作业。答案为听写和复核结果，仅供自测。第 1 套第 30 空的单复数差异见[复核说明](study/answers.md#q1)。
 
-> Alice **would have gone** to the party if she had known who was coming.
+## 按套复习
 
-艾丽斯去聚会了吗？试着把这个假设改成两句已经发生的事实。
+| 周次 | 逐句对照 | 条数 | 录音 | 学习通 |
+|:---|:---|---:|---:|:---|
+| 第 1 周 | [01　黑巧克力与视力](study/transcript.md#u01) | 32 | 32 | [参考答案](study/answers.md#q1) |
+| 第 2 周 | [02　三个人的假期](study/transcript.md#u02) | 34 | 34 | [参考答案](study/answers.md#q2) |
+| 第 2 周 | [03　《饥饿游戏》的首映票房](study/transcript.md#u03) | 31 | 31 | [参考答案](study/answers.md#q3) |
+| 第 2 周 | [04　告别演讲一 · 感谢](study/transcript.md#u04) | 10 | 10 | [参考答案](study/answers.md#q4) |
+| 第 2 周 | [05　短句一 · 爱情与家庭](study/transcript.md#u05) | 8 | 8 | [参考答案](study/answers.md#q5) |
+| 第 3 周 | [06　高龄毕业生诺拉](study/transcript.md#u06) | 20 | 20 | [参考答案](study/answers.md#q6) |
+| 第 3 周 | [07　校园与求职短对话](study/transcript.md#u07) | 37 | 37 | [参考答案](study/answers.md#q7) |
+| 第 4 周 | [08　入乡随俗](study/transcript.md#u08) | 7 | 7 | [参考答案](study/answers.md#q8) |
+| 第 4 周 | [09　文化的构成](study/transcript.md#u09) | 12 | 12 | [参考答案](study/answers.md#q9) |
+| 第 4 周 | [10　书写习惯](study/transcript.md#u10) | 29 | 29 | [参考答案](study/answers.md#q10) |
+| 第 4 周 | [11　林肯与《解放奴隶宣言》](study/transcript.md#u11) | 102 | 102 | [参考答案](study/answers.md#q11) |
+| 第 4 周 | [12　“9·11”纪念活动](study/transcript.md#u12) | 32 | 32 | [参考答案](study/answers.md#q12) |
+| 第 5 周 | [13　短句二 · 态度](study/transcript.md#u13) | 5 | 5 | [参考答案](study/answers.md#q13) |
+| 第 5 周 | [14　《风月俏佳人》片段](study/transcript.md#u14) | 65 | 65 | [参考答案](study/answers.md#q14) |
+| 第 5 周 | [15　善意的行动](study/transcript.md#u15) | 7 | 缺原声 | [参考答案](study/answers.md#q15) |
+| 第 5 周 | [16　人道主义事业](study/transcript.md#u16) | 9 | 9 | [参考答案](study/answers.md#q16) |
+| 第 5 周 | [17　日常短对话](study/transcript.md#u17) | 35 | 35 | [参考答案](study/answers.md#q17) |
+| 第 5 周 | [18　《新闻编辑室》片段](study/transcript.md#u18) | 73 | 73 | [参考答案](study/answers.md#q18) |
+| 第 5 周 | [19　刷牙习惯与心脏健康](study/transcript.md#u19) | 32 | 32 | [参考答案](study/answers.md#q19) |
+| 第 6 周 | [20　短句三 · 教育](study/transcript.md#u20) | 5 | 5 | [参考答案](study/answers.md#q20) |
+| 第 6 周 | [21　人类与自然](study/transcript.md#u21) | 8 | 8 | [参考答案](study/answers.md#q21) |
+| 第 6 周 | [22　冰暴中的数字](study/transcript.md#u22) | 10 | 10 | [参考答案](study/answers.md#q22) |
+| 第 6 周 | [23　动物园的角色](study/transcript.md#u23) | 33 | 33 | [参考答案](study/answers.md#q23) |
+| 第 8 周 | [24　科学与技术](study/transcript.md#u24) | 7 | 7 | [参考答案](study/answers.md#q24) |
+| 第 8 周 | [25　科学的基本特征](study/transcript.md#u25) | 11 | 11 | [参考答案](study/answers.md#q25) |
+| 第 8 周 | [26　身份盗用访谈](study/transcript.md#u26) | 29 | 29 | [参考答案](study/answers.md#q26) |
+| 第 8 周 | [27　告别演讲二 · 公民责任](study/transcript.md#u27) | 10 | 10 | [参考答案](study/answers.md#q27) |
+| 第 8 周 | [28　告别演讲三 · 行动](study/transcript.md#u28) | 13 | 13 | [参考答案](study/answers.md#q28) |
 
-<details>
-<summary>说完后看示范</summary>
+## 扩展练习与许可
 
-She didn’t know who was coming. She didn’t go to the party.
+[84 组改写例句与 Anki 使用方法](EXTRAS.md) · [卡片文件](cards.tsv) · [卡片工具](tools/cards.py)
 
-听到 **would have gone**，先别急着记成“去了”。后面的 **if she had known** 提示你，这里谈的是过去没发生的事。
+资料由 AI 辅助整理，可能存在听写、翻译或断句误差。欢迎在 [Issues](https://github.com/jinjunliu8-lang/english-listening-notes/issues) 标明套号、句号或空号反馈，勿附个人学习记录。
 
-[继续练习第 17 课](lessons/17.md)
-
-</details>
-
-## 怎么用
-
-1. **找一个听力难点。** 容易听混数字，就选[冰暴报道](lessons/22.md)。分不清说话人态度，就选[校园与求职](lessons/07.md)。
-2. **开口跟读。** 有对应素材时，先听一遍，记下人物、动作和转折词。也可以直接朗读每课三句英文，读第二遍时只看中文提示。
-3. **用 30 秒复述。** 合上例句，回答课末的问题，再展开提示核对。换一种自然说法也可以。
-4. **隔天复习。** 用卡片补出加粗表达，再自己造一句。两人练习时，一人读英文，一人记关键词并复述，随后交换。
-
-## 课程目录
-
-| 主题 | 训练重点 | 本课任务 |
-|---|---|---|
-| [01　黑巧克力与视力](lessons/01.md) | 双重否定 | 一小块巧克力能改善视力吗？ |
-| [02　三个人的假期](lessons/02.md) | 说话人切换 | 谁出国了，谁只在附近玩？ |
-| [03　《饥饿游戏》的首映票房](lessons/03.md) | 比较基准 | 比较三部影片的首周末收入。 |
-| [04　告别演讲一 · 感谢](lessons/04.md) | 动词排比 | 抓住动词，听出经历和感谢之间的联系。 |
-| [05　短句一 · 爱情与家庭](lessons/05.md) | 类比和对照 | 听句子里的两组对照。 |
-| [06　高龄毕业生诺拉](lessons/06.md) | 时间与动机 | 分清毕业纪录和主人公真正期待的事。 |
-| [07　校园与求职短对话](lessons/07.md) | 言外之意 | 听建议、身份和反话。 |
-| [08　入乡随俗](lessons/08.md) | 因果 | 听说话人如何从行为预测引出文化的定义。 |
-| [09　文化的构成](lessons/09.md) | 双向关系 | 弄清图中双向箭头的含义。 |
-| [10　书写习惯](lessons/10.md) | 人物关系 | 听明信片引发的回忆和倡议的目的。 |
-| [11　林肯与《解放奴隶宣言》](lessons/11.md) | 历史时间线 | 区分政策预告和正式生效。 |
-| [12　“9·11”纪念活动](lessons/12.md) | 时间与事件 | 把纪念仪式和当年的事件联系起来。 |
-| [13　短句二 · 态度](lessons/13.md) | 重音与否定 | 把句子拆成成对的意群。 |
-| [14　《风月俏佳人》片段](lessons/14.md) | 态度与语气 | 同样的 sorry 为什么听起来完全不同？ |
-| [15　善意的行动](lessons/15.md) | 对照结构 | 对比一次壮举和每天坚持的小事。 |
-| [16　人道主义事业](lessons/16.md) | 长句主干 | 先听当地困境，再听个人能做什么。 |
-| [17　日常短对话](lessons/17.md) | 过去虚拟语气 | 听懂没发生的事和没有直说的建议。 |
-| [18　《新闻编辑室》片段](lessons/18.md) | 立场变化 | 从回避问题，到反驳，再到回忆。 |
-| [19　刷牙习惯与心脏健康](lessons/19.md) | 相关与因果 | 分清相关性与因果关系。 |
-| [20　短句三 · 教育](lessons/20.md) | 类比 | 练习把一个道理说成一个比喻。 |
-| [21　人类与自然](lessons/21.md) | 推测语气 | 分清原因、后果和可能性。 |
-| [22　冰暴中的数字](lessons/22.md) | 数量与单位 | 每听到数字就记下它修饰的对象。 |
-| [23　动物园的角色](lessons/23.md) | 有限肯定 | 沿着展示、教育和保护三条线听访谈。 |
-| [24　科学与技术](lessons/24.md) | 让步与转折 | 听出说话人对技术的两面评价。 |
-| [25　科学的基本特征](lessons/25.md) | 否定倒装 | 听范围、特征和研究视角。 |
-| [26　身份盗用访谈](lessons/26.md) | 叙述反转 | 听清叙述者最初的判断怎样被推翻。 |
-| [27　告别演讲二 · 公民责任](lessons/27.md) | 从例子到观点 | 从演讲中的人物例子提炼观点。 |
-| [28　告别演讲三 · 行动](lessons/28.md) | 条件与行动 | 把行动建议和具体情境连起来。 |
-
-## 离线练习
-
-直接读 Markdown 无需安装软件。[下载仓库 ZIP](https://github.com/jinjunliu8-lang/english-listening-notes/archive/refs/heads/main.zip) 后，从 README 进入各课。
-
-**Anki**　导入 [cards.tsv](cards.tsv) 时选 UTF-8、制表符分隔和基础卡片类型。文件没有表头，第一列对应正面，第二列对应背面。正面保留英文语境和中文词义，背面给出参考表达、完整例句和译文。
-
-**命令行**　可选用 Python 3.9 或更高版本在仓库根目录运行，不需要第三方依赖。
-
-```bash
-# 随机练习五张卡，按回车揭晓
-python3 tools/cards.py --practice 5
-
-# 只练第 17 课的三张卡
-python3 tools/cards.py --practice 3 --lesson 17
-
-# 修改课程后，重新生成卡片并检查内容是否同步
-python3 tools/cards.py
-python3 tools/cards.py --check
-```
-
-## 材料来源与使用范围
-
-这是一份独立整理的英语学习资料。每课的英文是为复述练习重新编写的例句，中文翻译对应这些例句。自测题有多种合理答法。内容经 AI 辅助整理，欢迎通过 [Issues](https://github.com/jinjunliu8-lang/english-listening-notes/issues) 指出具体课次、句子和改进建议。
-
-部分主题提供 VOA Learning English 或白宫历史档案的延伸阅读链接。影视主题仅讨论情节和语言现象。旧闻中的数字和人物观点应结合报道时间和说话人的立场理解。
-
-仓库不分发课程录音、影视文件、完整逐字稿、平台试题或个人学习记录。需要听原声时，请使用自己有权访问的材料。提交改动时请只加入可以公开分享的内容。
-
-## 开源许可
-
-- [原创复习笔记与卡片](CONTENT-LICENSE.md)采用 **CC BY 4.0**，可署名分享和改编。
-- [卡片工具](tools/cards.py)采用 **[MIT](LICENSE)**。
-- 外部链接指向的作品保留各自的许可。
+原创扩展笔记和卡片采用 [CC BY 4.0](CONTENT-LICENSE.md)，工具代码采用 [MIT](LICENSE)。课程原声、影视对白和其他第三方材料的权利归各自权利人，本项目未对这些内容授予开放许可。详见[内容使用说明](CONTENT-LICENSE.md)。

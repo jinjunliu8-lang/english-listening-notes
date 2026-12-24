@@ -8,3 +8,5 @@ local/
 *.m4a
 *.mp4
 *.zip
+!/study/audio/*.mp3
+!/study/review.mp3
