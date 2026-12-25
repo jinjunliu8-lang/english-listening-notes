@@ -80,7 +80,28 @@
 | 34 | `or` | 35 | `delay` | 36 | `some` |
 | 37 | `forms` | 38 | `of` | 39 | `cell` |
 | 40 | `damage` | | | | |
+### 补充 · Exercise 3 Internet Addiction（网络成瘾）
 
+填空 40 空 · 听力原文及学习通题面核对
+
+根据补充的听力文本和学习通题面整理，尚未提交验证平台判分。第 27、34 空为多词短语，须完整填入同一个作答框。
+
+| 空号 | 答案 | 空号 | 答案 | 空号 | 答案 |
+|---:|---|---:|---|---:|---|
+| 1 | `addiction` | 2 | `mentioned` | 3 | `dependence` |
+| 4 | `technology` | 5 | `severe` | 6 | `Internet` |
+| 7 | `psychologist` | 8 | `that` | 9 | `should` |
+| 10 | `be` | 11 | `taken` | 12 | `lightly` |
+| 13 | `exaggerating` | 14 | `colleagues` | 15 | `negative` |
+| 16 | `patients` | 17 | `survey` | 18 | `Absolutely` |
+| 19 | `moods` | 20 | `consequences` | 21 | `financial` |
+| 22 | `legal` | 23 | `constantly` | 24 | `murdering` |
+| 25 | `virtual` | 26 | `actual` | 27 | `They throw themselves into an imaginary world` |
+| 28 | `cases` | 29 | `suicide` | 30 | `costly` |
+| 31 | `access` | 32 | `tools` | 33 | `addicted` |
+| 34 | `Take a break` | 35 | `frustrated` | 36 | `received` |
+| 37 | `uncomfortable` | 38 | `monitor` | 39 | `certain` |
+| 40 | `extent` | | | | |
 
 ## 第2周
 
